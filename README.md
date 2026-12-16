@@ -11,7 +11,7 @@
 ---
 
 ## Overview
-This repository hosts the public release of independent security research into a second anti-crime technology ecosystem, informally titled "Verkracked". The devices assessed were an outdoor cellular gateway, a wireless alarm hub, an LTE modem module, a bullet security camera/LPR, and an alarm console.
+This repository hosts the public release of independent security research into a second anti-crime technology ecosystem, informally titled "Verkracked". Specifically Verkada devices were assessed including an outdoor cellular gateway, a wireless alarm hub, an LTE modem module, a bullet security camera/LPR, and an alarm console.
 
 It documents **53 findings** related but not limited to credentials and authentication, improper access control, and debug and maintenance interfaces. Three are rated High, twenty-six Medium, eleven Low, and thirteen Informational. About a dozen related VINCE cases are open, and CVE assignment for the findings remains pending.
 
